@@ -56,7 +56,7 @@ Soy desarrollador de software y disfruto convirtiendo ideas en soluciones manten
 
 ```text
 ⭐  Stars recibidas                8
-●   Commits                    6,220
+●   Commits                    6,228
 ⑂   Pull requests                305
 ◉   Issues                        77
 ◆   Repositorios                  98
